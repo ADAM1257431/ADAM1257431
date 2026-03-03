@@ -68,7 +68,7 @@ I enjoy building scalable applications and continuously improving my skills in m
 
 ## 📫 Contact
 - 💼 LinkedIn: https://www.linkedin.com/in/adam-ait-hmyed-6346a0332?utm_source=share_via&utm_content=profile&utm_medium=member_ios
-- 📧 Email: adamhamidy55@gmail.com
+- 📧 Email: adamaithmyed@gmail.com
 
 ---
 
